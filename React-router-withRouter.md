@@ -1,5 +1,5 @@
 Version 3 of react-router
-```
+```js
 import React from 'react';
 import { withRouter } from 'react-router';
 
@@ -18,10 +18,10 @@ export class Example extends React.Component {
 }
 
 export default withRouter(Example);
-```js
+```
 
 Version 4 of react-router
-```
+```js
 import React from 'react';
 import { withRouter } from 'react-router';
 
@@ -40,4 +40,4 @@ export class Example extends React.Component {
 }
 
 export default withRouter(Example);
-```js
+```
