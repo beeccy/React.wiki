@@ -20,7 +20,7 @@ export class Example extends React.Component {
 export default withRouter(Example);
 ```
 
-Version 4 of react-router
+Version 4 of [react-router](https://reacttraining.com/react-router/web/api/history)
 ```js
 import React from 'react';
 import { withRouter } from 'react-router';
