@@ -1,4 +1,4 @@
-Version 3 of react-router
+Version 3 of [react-router](https://github.com/ReactTraining/react-router/blob/v3/docs/API.md#routercontext)
 ```js
 import React from 'react';
 import { withRouter } from 'react-router';
