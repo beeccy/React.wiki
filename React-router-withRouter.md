@@ -18,7 +18,7 @@ export class Example extends React.Component {
 }
 
 export default withRouter(Example);
-```
+```js
 
 Version 4 of react-router
 ```
@@ -40,4 +40,4 @@ export class Example extends React.Component {
 }
 
 export default withRouter(Example);
-```
+```js
