@@ -3,7 +3,7 @@ Version 3 of React
 import React from 'react';
 import { withRouter } from 'react-router';
 
-export class TradeActions extends React.Component {
+export class Example extends React.Component {
   gotoURL = (event) => {
     this.props.router.push('/url');
   }
@@ -17,7 +17,7 @@ export class TradeActions extends React.Component {
   }
 }
 
-export default withRouter(TradeActions);
+export default withRouter(Example);
 ```
 
 Version 4 of React
@@ -25,7 +25,7 @@ Version 4 of React
 import React from 'react';
 import { withRouter } from 'react-router';
 
-export class TradeActions extends React.Component {
+export class Example extends React.Component {
   gotoURL = (event) => {
     this.props.history.push('/url');
   }
@@ -39,5 +39,5 @@ export class TradeActions extends React.Component {
   }
 }
 
-export default withRouter(TradeActions);
+export default withRouter(Example);
 ```
